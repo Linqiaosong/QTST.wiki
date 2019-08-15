@@ -1,0 +1,1 @@
+[PDF版使用手册](https://github.com/Linqiaosong/QD/files/3504891/QD_1_4_manual.pdf)
