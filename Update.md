@@ -1,10 +1,10 @@
 ## 版本更新记录
 v1.4
 * 更新了UI，更正了一些错误显示
-* 更新了使用手册，在```QD_1_4_manual```文件夹下
-    * ```QD_1_4_manual.md```手册需要使用安装了Markdown All in One插件的Visual Studio Code查看。
-    * ```QD_1_4_manual.html```
-    * ```QD_1_4_manual.pdf```
+* 更新了使用手册，在```manual```文件夹下
+    * ```manual.md```手册需要使用安装了Markdown All in One插件的Visual Studio Code查看。
+    * ```manual.html```
+    * ```manual.pdf```
 
 v1.3
 * 更新了UI，更正了一些错误显示
@@ -29,4 +29,4 @@ v1.0
   * 基于配分函数的计算                            
 * 支持双分子反应的量子过渡态理论动力学计算            
   * 基于自由能的计算                              
-  * 基于配分函数的计算
+  * 基于配分函数的计算                            
